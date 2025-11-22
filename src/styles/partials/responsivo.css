@@ -29,20 +29,6 @@
 }
 
 
-
-@media (width >= 64rem) {
-  .box-search {
-    width: auto;
-    margin: 0;
-  }
-
-  .hero-title {
-    font-size: 7rem;
-  }
-}
-
-
-
 @media (min-width: 768px) {
     .header-content {
         flex-wrap: nowrap;
@@ -62,15 +48,3 @@
         display: none;
     }
 }
-
- /* @media (min-width: 768px) {
-    
-    .footer-content p {
-        order: 2;
-        margin-top: 0;
-    }
-    .footer-links {
-        order: 1;
-        margin-top: 0;
-    }
-} */

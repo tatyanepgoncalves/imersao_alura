@@ -2,60 +2,67 @@
     {
         "type": "Filme",
         "id": 1,
-        "title": "O Enigma da Lua",
-        "genre": "Aventura, Ficção Científica",
-        "details": "145 min",
-        "image": "https://placehold.co/600x400/22c55e/ffffff?text=Filme+1",
-        "tag_color": "#22c55e"
+        "title": "Central do Brasil",
+        "genre": "Drama",
+        "details": "113 min",
+        "image": "./src/images/central_do_brasil.jpeg",
+        "tag_color": "#8b5cf6",
+        "streaming_link": "https://streaming.com/central-do-brasil"
     },
     {
         "type": "Filme",
         "id": 2,
-        "title": "Sombras da Cidade",
-        "genre": "Thriller, Drama",
-        "details": "110 min",
-        "image": "https://placehold.co/600x400/ef4444/ffffff?text=Filme+2",
-        "tag_color": "#ef4444"
+        "title": "Truque de Mestre",
+        "genre": "Thriller, Crime",
+        "details": "115 min",
+        "image": "./src/images/truque_de_mestre.jpeg",
+        "tag_color": "#10b981",
+        "streaming_link": "https://streaming.com/truque-de-mestre"
     },
     {
         "type": "Filme",
         "id": 3,
-        "title": "A Lenda do Farol",
-        "genre": "Fantasia, Mistério",
-        "details": "98 min",
-        "image": "https://placehold.co/600x400/f59e0b/ffffff?text=Filme+3",
-        "tag_color": "#f59e0b"
+        "title": "Mãos Talentosas",
+        "genre": "Biografia, Drama",
+        "details": "90 min",
+        "image": "./src/images/maos_talentosas.jpeg",
+        "tag_color": "#f43f5e",
+        "streaming_link": "https://streaming.com/maos-talentosas"
     },
     {
         "type": "Série",
         "id": 4,
-        "title": "Projeto Nexus",
-        "genre": "Ficção Científica",
-        "details": "3 Temporadas | 30 Episódios",
-        "tag_color": "#60a5fa"
+        "title": "Valéria",
+        "genre": "Comédia Romântica",
+        "details": "4 Temporadas | 32 Episódios",
+        "tag_color": "#f97316",
+        "streaming_link": "https://streaming.com/valeria"
     },
     {
         "type": "Série",
         "id": 5,
-        "title": "Crônicas do Reino",
-        "genre": "Fantasia",
-        "details": "8 Temporadas | 73 Episódios",
-        "tag_color": "#fcd34d"
+        "title": "Emily em Paris",
+        "genre": "Comédia, Drama",
+        "details": "4 Temporadas | 40 Episódios",
+        "tag_color": "#ec4899",
+        "streaming_link": "https://streaming.com/emily-em-paris"
     },
     {
         "type": "Série",
         "id": 6,
-        "title": "O Legado Perdido",
-        "genre": "Mistério",
-        "details": "1 Temporada | 10 Episódios",
-        "tag_color": "#f87171"
+        "title": "This Is Us",
+        "genre": "Drama, Família",
+        "details": "6 Temporadas | 106 Episódios",
+        "tag_color": "#06b6d4",
+        "streaming_link": "https://streaming.com/this-is-us"
     },
     {
         "type": "Série",
         "id": 7,
-        "title": "Vida de Startups",
-        "genre": "Comédia",
-        "details": "5 Temporadas | 55 Episódios",
-        "tag_color": "#34d399"
+        "title": "The Chosen",
+        "genre": "Drama, Histórico",
+        "details": "5 Temporadas | 40 Episódios",
+        "tag_color": "#fbbf24",
+        "streaming_link": "https://streaming.com/the-chosen"
     }
 ]

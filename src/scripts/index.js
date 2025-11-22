@@ -56,7 +56,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="movie-card-body">
                     <h3 id="filme-${filme.id}-title">${filme.title}</h3>
                     <p>${filme.genre} | ${filme.details}</p>
-                    <a href="#">Ver Detalhes &rarr;</a>
+                    <a href="${filme.streaming_link}" target="_blank">Ver Detalhes &rarr;</a>
                 </div>
             `;
             filmesContainer.appendChild(article);
