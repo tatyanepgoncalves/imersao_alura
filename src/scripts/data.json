@@ -1,0 +1,61 @@
+[
+    {
+        "type": "Filme",
+        "id": 1,
+        "title": "O Enigma da Lua",
+        "genre": "Aventura, Ficção Científica",
+        "details": "145 min",
+        "image": "https://placehold.co/600x400/22c55e/ffffff?text=Filme+1",
+        "tag_color": "#22c55e"
+    },
+    {
+        "type": "Filme",
+        "id": 2,
+        "title": "Sombras da Cidade",
+        "genre": "Thriller, Drama",
+        "details": "110 min",
+        "image": "https://placehold.co/600x400/ef4444/ffffff?text=Filme+2",
+        "tag_color": "#ef4444"
+    },
+    {
+        "type": "Filme",
+        "id": 3,
+        "title": "A Lenda do Farol",
+        "genre": "Fantasia, Mistério",
+        "details": "98 min",
+        "image": "https://placehold.co/600x400/f59e0b/ffffff?text=Filme+3",
+        "tag_color": "#f59e0b"
+    },
+    {
+        "type": "Série",
+        "id": 4,
+        "title": "Projeto Nexus",
+        "genre": "Ficção Científica",
+        "details": "3 Temporadas | 30 Episódios",
+        "tag_color": "#60a5fa"
+    },
+    {
+        "type": "Série",
+        "id": 5,
+        "title": "Crônicas do Reino",
+        "genre": "Fantasia",
+        "details": "8 Temporadas | 73 Episódios",
+        "tag_color": "#fcd34d"
+    },
+    {
+        "type": "Série",
+        "id": 6,
+        "title": "O Legado Perdido",
+        "genre": "Mistério",
+        "details": "1 Temporada | 10 Episódios",
+        "tag_color": "#f87171"
+    },
+    {
+        "type": "Série",
+        "id": 7,
+        "title": "Vida de Startups",
+        "genre": "Comédia",
+        "details": "5 Temporadas | 55 Episódios",
+        "tag_color": "#34d399"
+    }
+]

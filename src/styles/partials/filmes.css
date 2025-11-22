@@ -1,0 +1,63 @@
+:root {
+  --zinc-50: #fafafa;
+  --zinc-100: #f4f4f5;
+  --zinc-200: #e4e4e7;
+  --zinc-300: #d4d4d8;
+  --zinc-400: #a1a1aa;
+  --zinc-500: #71717a;
+  --zinc-600: #52525b;
+  --zinc-700: #3f3f46;
+  --primary-dark: #27272a;
+  --secondary-dark: #18181b;
+  --zinc-950: #09090b;
+
+  --accent: #dc2626;
+
+
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+
+/* Card de Filme (Article) */
+.movie-card {
+  background-color: var(--primary-dark);
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.movie-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 14rem; /* 56 */
+  object-fit: cover;
+}
+
+.movie-card-body {
+  padding: 1.5rem;
+}
+
+.movie-card-body h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--zinc-100);
+}
+
+.movie-card-body p {
+  color: var(--zinc-300);
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.movie-card-body a {
+  font-weight: 500;
+}
+
+        

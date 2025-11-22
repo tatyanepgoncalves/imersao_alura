@@ -1,0 +1,71 @@
+:root {
+  --zinc-50: #fafafa;
+  --zinc-100: #f4f4f5;
+  --zinc-200: #e4e4e7;
+  --zinc-300: #d4d4d8;
+  --zinc-400: #a1a1aa;
+  --zinc-500: #71717a;
+  --zinc-600: #52525b;
+  --zinc-700: #3f3f46;
+  --primary-dark: #27272a;
+  --secondary-dark: #18181b;
+  --zinc-950: #09090b;
+
+  --accent: #dc2626;
+
+
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+.filmes,
+.series {
+  display: grid;
+  place-content: center;
+}
+
+.filmes-content,
+.series-content {
+  display: flex;
+  flex-direction: column;
+  max-width: 1280px;
+  width: 100%;
+  padding: 0 1rem;
+}
+
+
+/* Seções de Conteúdo */
+.content-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 4rem 0;
+}
+
+#series {
+  background-color: rgba(30, 41, 59, 0.5); /* primary-dark/50 */
+}
+
+.section-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+/* Grid de Conteúdo */
+.content-grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+#filmes .content-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+#series .content-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+

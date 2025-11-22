@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./src/styles/style.css">
+  <title>Cinemateca Digital | Base de Conhecimento</title>
+</head>
+
+<body>
+  <!-- Header  (Cabeçalho com Navegação e Busca) -->
+  <header>
+    <div class="container header-content">
+
+      <div class="block">
+        <hgroup class="logo-group">
+          <a class="logo" href="#inicio">
+            Cinemateca Digital
+          </a>
+        </hgroup>
+
+        <!-- Navegação (Order 2 em mobile, 3 em desktop) -->
+        <nav class="nav-container">
+          <button id="mobile-menu-button" class="mobile-menu-button" aria-expanded="false" aria-controls="mobile-menu"
+            aria-label="Abrir menu de navegação">
+            <img src="./src/images/menu.svg" alt="Ícone de menu">
+          </button>
+          <ul class="nav-links" role="menubar">
+            <li role="none"><a href="#inicio" class="nav-link" role="menuitem">Início</a></li>
+            <li role="none"><a href="#filmes" class="nav-link" role="menuitem">Filmes</a></li>
+            <li role="none"><a href="#series" class="nav-link" role="menuitem">Séries</a></li>
+            <li role="none"><a href="#sobre" class="nav-link" role="menuitem">Sobre</a></li>
+          </ul>
+        </nav>
+      </div>
+      <!-- Logo/Título Principal -->
+
+      <nav id="mobile-menu" class="mobile-menu" role="menu">
+        <a href="#inicio" role="menuitem">Início</a>
+        <a href="#filmes" role="menuitem">Filmes</a>
+        <a href="#series" role="menuitem">Séries</a>
+        <a href="#sobre" role="menuitem">Sobre</a>
+      </nav>
+
+
+      <!-- Formulário de busca (Order 3 em mobile, 2 em desktop) -->
+      <form class="search-form" role="search">
+        <div class="search-group">
+          <input class="search-input" type="search" placeholder="Buscar filmes, séries, atores..." />
+
+          <button type="submit" class="search-button" onclick="iniciarBusca()">
+            <img src="./src/images/search.svg" alt="Icone de lupa" />
+          </button>
+        </div>
+      </form>
+    </div>
+
+  </header>
+
+  <!-- Main (Conteúdo Principal da Página) -->
+  <main>
+
+    <!-- Seção de Destaque (Hero) -->
+    <section id="inicio" class="hero">
+      <div class="hero-container">
+        <h1>Seu Guia Definitivo</h1>
+        <p>A Base de Conhecimento que organiza, analisa e recomenda o melhor do universo audiovisual.</p>
+        <a href="#filmes" class="cta-button">Explorar Conteúdo Agora</a>
+      </div>
+    </section>
+
+    <!-- Section (Filmes em Destaque) -->
+    <section id="filmes" class="content-section">
+      <div class="filmes-content">
+        <h2 class="section-title">Filmes em Destaque</h2>
+        <!-- O conteúdo dos filmes será injetado aqui pelo JavaScript -->
+        <div id="filmes-container" class="content-grid">
+          <p>Carregando filmes...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Section (Séries Populares) -->
+    <section id="series" class="content-section">
+      <div class="series-content">
+        <h2 class="section-title">Séries Populares</h2>
+        <!-- O conteúdo das séries será injetado aqui pelo JavaScript -->
+        <div id="series-container" class="content-grid">
+          <p>Carregando séries...</p>
+        </div>
+
+        <!-- Sobre a Base de Dados -->
+        <article id="sobre" class="footer-content">
+          <p>Interessado em saber como esta base de dados foi criada?</p>
+          <a href="#">
+            Leia mais sobre o projeto
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer (Rodapé) -->
+  <footer>
+    <div class="footer-container">
+      <!-- Links Secundários (MD: Ordem 1) -->
+      <div class="footer-links">
+        <a href="#" class="text-sm">Privacidade</a>
+        <a href="#" class="text-sm">Termos de Uso</a>
+        <a href="#" class="text-sm">Contato</a>
+      </div>
+      <!-- Direitos Autorais (MD: Ordem 2) -->
+      <p>© 2025 Cinemateca Digital. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="./src/scripts/index.js"></script>
+</body>
+
+</html>
